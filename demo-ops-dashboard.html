@@ -42,7 +42,8 @@ td{padding:11px 8px;border-bottom:1px solid #EEECE6;white-space:nowrap}
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a href="index.html" style="text-decoration:none;font-weight:600">← Grant Chapel</a>
+<a id="back-home" href="index.html" style="text-decoration:none;font-weight:600">← Grant Chapel</a>
+<script>if(new URLSearchParams(location.search).get("ref")==="fiverr"){document.getElementById("back-home").href="fiverr.html";}</script>
 <span class="badge mono">DEMO · SAMPLE DATA · NOT A REAL CLIENT'S NUMBERS</span>
 </div></header>
 
