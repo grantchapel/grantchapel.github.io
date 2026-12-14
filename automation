@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Chapel — Automation for small businesses</title>
+<meta name="description" content="Show me the task your team hates doing. Grant Chapel walks through it with you, shows how it can run on its own, and builds the automation at a fixed price. Based in Cincinnati, OH.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F4F3EF}
+h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
+a{color:#16181D}a:hover{color:#B4440A}
+.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:14px;text-transform:uppercase;letter-spacing:0.04em;color:#B4440A}
+.card{flex:1 1 250px;background:#FFFFFF;border:1px solid #DDDBD3;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-size:21px;font-weight:600}
+.card p{margin:0;font-size:15px;line-height:1.6;color:#4A4E57}
+.tag{font-family:'JetBrains Mono',monospace;font-size:13px;color:#5B5F68}
+.step{flex:1 1 200px;display:flex;flex-direction:column;gap:10px}
+.step h3{margin:0;font-size:20px;font-weight:600}
+.step p{margin:0;font-size:15px;line-height:1.6;color:#4A4E57}
+.num{width:44px;height:44px;border-radius:8px;background:#16181D;color:#F4F3EF;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:15px}
+@media (max-width:640px){h1{font-size:42px !important}h2{font-size:32px !important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #16181D; background: #F4F3EF; width: 100%;">
+
+<!-- NAV -->
+<header style="border-bottom: 1px solid #DDDBD3; background: #F4F3EF;">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #16181D;">
+<span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 6px; background: #16181D; color: #F4F3EF; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px;">GC</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px;">Grant Chapel</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500;">
+<a href="#automate" style="text-decoration: none;">What I automate</a>
+<a href="#walkthrough" style="text-decoration: none;">How it works</a>
+<a href="#pricing" style="text-decoration: none;">Pricing</a>
+<a href="index.html#work" style="text-decoration: none;">Work</a>
+<a href="https://calendly.com/grantchapel22" target="_blank" rel="noopener" style="text-decoration: none; background: #16181D; color: #F4F3EF; padding: 12px 18px; border-radius: 8px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Book a walkthrough</a>
+</div>
+</nav>
+</header>
+
+<!-- OFFER BANNER -->
+<a href="https://calendly.com/grantchapel22" target="_blank" rel="noopener" style="display: block; text-decoration: none; background: #F07A2E; color: #16181D;">
+<span style="max-width: 1200px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; text-align: center; font-size: 16px; line-height: 1.45;">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; background: #16181D; color: #F4F3EF; padding: 4px 8px; border-radius: 4px;">Limited offer</span>
+<span><strong>Free custom automation for my next 10 clients.</strong> Optional monthly fee to keep it running.</span>
+<span style="font-weight: 600; text-decoration: underline;">Claim a spot →</span>
+</span>
+</a>
+
+<!-- HERO -->
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center;">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
+<p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase;"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 2px; background: #F07A2E;"></span>Automation for small businesses</p>
+<h1 style="margin: 0; font-size: 60px; line-height: 1.04; font-weight: 700; letter-spacing: -0.02em;">Show me the task you hate. I'll show you how it runs on its own.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #4A4E57; max-width: 580px;">I automate the behind-the-scenes work of small businesses: orders, inventory, moving data between apps, reports and alerts. You share your screen and walk me through one task. I map it with you, tell you what it costs you today, and what it would take to make it run by itself.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px;">
+<a href="https://calendly.com/grantchapel22" target="_blank" rel="noopener" style="text-decoration: none; background: #F07A2E; color: #16181D; font-weight: 600; font-size: 16px; padding: 16px 24px; border-radius: 8px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Book a free walkthrough</a>
+<a href="#walkthrough" style="text-decoration: none; color: #16181D; font-weight: 600; font-size: 16px; padding: 16px 24px; border-radius: 8px; border: 1.5px solid #16181D; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">How it works</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #5B5F68;">Free, no obligation · by screen share anywhere in the US, or in person around Cincinnati</p>
+</div>
+
+<!-- Example sizing card -->
+<figure style="flex: 1 1 380px; min-width: 0; margin: 0; background: #16181D; color: #F4F3EF; border-radius: 14px; padding: 28px; box-shadow: 0 24px 48px -24px rgba(22,24,29,0.45); display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px;">Walkthrough notes</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 9px; border-radius: 4px; border: 1px solid #5B6070; color: #C9CBD1;">EXAMPLE</span>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #343842; font-size: 15px;">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #2C3038;"><span style="color: #C9CBD1;">Task</span><span style="text-align: right;">Copy web orders into the invoicing app</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #2C3038;"><span style="color: #C9CBD1;">Time spent</span><span>5 hours a week</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #2C3038;"><span style="color: #C9CBD1;">Cost today</span><span>$6,500 a year at $25/hr</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #2C3038;"><span style="color: #C9CBD1;">Fix</span><span style="text-align: right;">Orders sync automatically; a person only approves exceptions</span></div>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+<span style="font-size: 14px; color: #C9CBD1;">Payback on a $1,500 build</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 600; color: #F07A2E;">~12 weeks</span>
+</div>
+<figcaption style="font-size: 13px; color: #B5B8C0;">Every walkthrough ends with numbers like these for your task.</figcaption>
+</figure>
+</section>
+
+<!-- WHAT I AUTOMATE -->
+<section id="automate" aria-labelledby="automate-h" style="background: #EAE8E1; border-top: 1px solid #DDDBD3; border-bottom: 1px solid #DDDBD3;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px;">
+<p class="eyebrow">What I automate</p>
+<h2 id="automate-h" style="margin: 0; font-size: 42px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.1;">The technical side of running a business</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4E57;">Not marketing posts. The repetitive work behind the scenes that someone on your team does by hand every day.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
+<article class="card"><span class="tag">ORDERS &amp; RETURNS</span><h3>Orders that process themselves</h3><p>Order lookups, return orders and status updates handled automatically. My returns tool cut each return from about 20 minutes to 2.</p></article>
+<article class="card"><span class="tag">INVENTORY &amp; CATALOG</span><h3>Stock and listings in sync</h3><p>Stock levels, product images and listings kept up to date across every channel. I built an image sync for more than 50,000 SKUs.</p></article>
+<article class="card"><span class="tag">DATA BETWEEN APPS</span><h3>No more copy and paste</h3><p>Orders, customers and invoices move between your store, spreadsheets, accounting and shipping software on their own.</p></article>
+<article class="card"><span class="tag">DASHBOARDS &amp; REPORTS</span><h3>One view of your business</h3><p>The numbers you check every morning, pulled from every system into one live page or a report in your inbox.</p></article>
+<article class="card"><span class="tag">ALERTS &amp; CHECKS</span><h3>Problems caught early</h3><p>Stuck orders, low stock and failed syncs flagged the same day by email or text, not discovered by a customer.</p></article>
+<article class="card"><span class="tag">FORMS &amp; DOCUMENTS</span><h3>Paperwork that files itself</h3><p>Forms, invoices and email attachments read, sorted and entered into the right system, with a person checking anything unusual.</p></article>
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="walkthrough" aria-labelledby="walk-h" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px;">
+<p class="eyebrow">How it works</p>
+<h2 id="walk-h" style="margin: 0; font-size: 42px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.1;">We start with your problem, not a sales deck</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 24px;">
+<li class="step"><span class="num" aria-hidden="true">1</span><h3>Free walkthrough</h3><p>Share your screen and show me one task, start to finish. I map it live and tell you on the call whether it's worth automating.</p></li>
+<li class="step"><span class="num" aria-hidden="true">2</span><h3>Automation Audit</h3><p>A 1–2 hour session covering every repetitive task your team names. You get a written plan with hours saved, a fixed price and payback for each.</p></li>
+<li class="step"><span class="num" aria-hidden="true">3</span><h3>Build</h3><p>One automation at a time, at a fixed price, tested on your real data before it goes live.</p></li>
+<li class="step"><span class="num" aria-hidden="true">4</span><h3>Handoff</h3><p>A recorded walkthrough, a one-page guide, and every account in your name. You own everything I build.</p></li>
+<li class="step"><span class="num" aria-hidden="true" style="background: #F07A2E; color: #16181D;">5</span><h3>Care plan</h3><p>Optional. I monitor your automations, fix them when an app changes, and add small improvements each month.</p></li>
+</ol>
+</section>
+
+<!-- FIT -->
+<section aria-labelledby="fit-h" style="background: #16181D; color: #F4F3EF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 36px;">
+<h2 id="fit-h" style="margin: 0; font-size: 36px; font-weight: 600; letter-spacing: -0.01em;">Is this a fit for you?</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px;">
+<div style="flex: 1 1 320px; border-top: 2px solid #F07A2E; padding-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600;">A good fit</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CBD1;">Teams of 3 to 50 people that run on software but have no developer: online sellers, warehouses and 3PLs, resellers, and service businesses with scheduling and job data. Someone spends a few hours a week on the same task.</p>
+</div>
+<div style="flex: 1 1 320px; border-top: 2px solid #5B6070; padding-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600;">Probably not a fit</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CBD1;">Social media and ad content, or work that changes every time. If a task isn't worth automating, I'll tell you on the call.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" aria-labelledby="pricing-h" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px;">
+<p class="eyebrow">Pricing</p>
+<h2 id="pricing-h" style="margin: 0; font-size: 42px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.1;">Fixed prices, no surprise hourly bills</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
+<article class="card" style="border: 2px solid #16181D; padding: 27px;"><span class="tag">01 · START HERE</span><h3>Walkthrough call</h3><p>20 minutes on screen share, looking at one task. You leave knowing whether it's worth automating.</p><p style="margin-top: auto; font-weight: 600; font-size: 16px; color: #16181D;">Free</p></article>
+<article class="card"><span class="tag">02 · PLAN</span><h3>Automation Audit</h3><p>A 1–2 hour working session and a written plan with a quote for each task.</p><p style="margin-top: auto; font-weight: 600; font-size: 16px; color: #16181D;">$500 · credited toward your build</p></article>
+<article class="card" style="border: 2px solid #F07A2E; padding: 27px;"><span class="tag" style="color: #B4440A;">03 · BUILD · LIMITED OFFER</span><h3>Automation build</h3><p>One workflow, integration or dashboard, built, tested and handed over.</p><p style="margin-top: auto; font-weight: 600; font-size: 16px; color: #16181D;"><span style="color: #B4440A;">Free for my next 10 clients</span><br><span style="font-weight: 500; color: #5B5F68;">Normally from $1,000</span></p></article>
+<article class="card"><span class="tag">04 · KEEP IT RUNNING</span><h3>Care plan</h3><p>Monitoring, fixes when your apps change, and small improvements.</p><p style="margin-top: auto; font-weight: 600; font-size: 16px; color: #16181D;">From $250 / month</p></article>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4A4E57; max-width: 820px;"><strong>About the free build:</strong> for my next 10 clients, I'll build one custom automation free of charge. We agree on the scope together on the walkthrough call. After it's built, you can keep it as is, or I can keep it running on a care plan for an optional monthly fee.</p>
+<p style="margin: 0; font-size: 14px; color: #5B5F68;">Software subscriptions an automation needs (for example Zapier, n8n or hosting) are billed to you directly, so you keep full control of them.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-h" style="background: #16181D; color: #F4F3EF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: space-between;">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px;">
+<h2 id="contact-h" style="margin: 0; font-size: 46px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.08;">Pick the one task you'd love to never do again.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9CBD1;">Show it to me on a free walkthrough. If it can run on its own, you'll leave with a plan and a price. If it can't, I'll say so.</p>
+</div>
+<div style="flex: 0 1 360px; display: flex; flex-direction: column; gap: 14px;">
+<a href="https://calendly.com/grantchapel22" target="_blank" rel="noopener" style="text-decoration: none; background: #F07A2E; color: #16181D; font-weight: 600; font-size: 17px; padding: 18px 26px; border-radius: 8px; min-height: 56px; box-sizing: border-box; display: flex; align-items: center; justify-content: center;">Book a free walkthrough</a>
+<a href="mailto:grantchapel22@gmail.com" style="text-decoration: none; color: #F4F3EF; font-weight: 600; font-size: 16px; padding: 16px 24px; border-radius: 8px; border: 1.5px solid #5B6070; min-height: 52px; box-sizing: border-box; display: flex; align-items: center; justify-content: center;">grantchapel22@gmail.com</a>
+<a href="index.html#work" style="text-decoration: none; color: #F4F3EF; font-weight: 600; font-size: 16px; padding: 16px 24px; border-radius: 8px; border: 1.5px solid #5B6070; min-height: 52px; box-sizing: border-box; display: flex; align-items: center; justify-content: center;">See past work</a>
+</div>
+</div>
+<footer style="border-top: 1px solid #2C3038;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #B5B8C0;">
+<span>© 2026 Grant Chapel · Automation for small businesses</span>
+<span>Cincinnati, Ohio · <a href="https://www.linkedin.com/in/grant-chapel-bb81021ba/" target="_blank" rel="noopener" style="color: #B5B8C0;">LinkedIn</a> · <a href="mailto:grantchapel22@gmail.com" style="color: #B5B8C0;">Email</a></span>
+</div>
+</footer>
+</section>
+
+</div>
+</body>
+</html>
