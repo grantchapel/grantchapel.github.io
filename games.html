@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Chapel: Unity games</title>
+<meta name="claude:search" content="A game developer portfolio page for Grant Chapel with three Unity and C# projects: Gamifying Code, Ultimate Buggy Pusher and Eldovra. Each has a gameplay preview video, a short description of what was built and links. Full-width colour bands, one per game.">
+<meta name="description" content="Unity and C# games by Grant Chapel: Gamifying Code, Ultimate Buggy Pusher and Eldovra, with gameplay videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F4F3EF;--ink:#16181D;--soft:#4A4E57;--hot:#F07A2E}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Space Grotesk',Inter,system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.in{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,3vw,32px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header .in{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:16px}
+.me{display:flex;gap:10px;align-items:center;text-decoration:none;font:600 18px 'Space Grotesk',sans-serif}
+.me b{width:32px;height:32px;border-radius:6px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}
+.hero{padding-block:clamp(28px,5vw,64px) clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(36px,5.4vw,60px);max-width:17ch}
+.hero p{max-width:60ch;font-size:19px;color:var(--soft);margin:18px 0 32px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pick a{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/11;background:#111;color:#fff;text-decoration:none}
+.pick img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.pick a:hover img{transform:scale(1.04)}
+.pick span{position:absolute;inset:auto 0 0;padding:44px 16px 14px;background:linear-gradient(transparent,#000d);font:600 19px 'Space Grotesk',sans-serif}
+@media(max-width:640px){.pick{grid-template-columns:minmax(0,1fr)}.pick a{aspect-ratio:16/8}}
+</style>
+<header><div class="in">
+<a class="me" href="https://grantchapel.github.io/"><b>GC</b>Grant Chapel</a>
+<nav aria-label="Main"><a href="https://github.com/tnarg22-dev">GitHub</a><a href="https://www.linkedin.com/in/grant-chapel-bb81021ba/">LinkedIn</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero in">
+<h1>Games I build in Unity and C#</h1>
+<p>I'm a developer in Cincinnati with a Bachelor's in Information Technology (Game Development). Here are three projects, with gameplay from each.</p>
+<div class="pick">
+<a href="#gamifying-code"><img src="media/gamifying-code.jpg" alt="" ><span>Gamifying Code</span></a>
+<a href="#buggy"><img src="media/buggy.jpg" alt="" ><span>Ultimate Buggy Pusher</span></a>
+<a href="#eldovra"><img src="media/eldovra.jpg" alt="" ><span>Eldovra</span></a>
+</div>
+</section>
+<style>
+.game{padding-block:clamp(44px,6vw,84px);color:#fff}
+.game video{width:100%;display:block;border-radius:12px;background:#000;box-shadow:0 18px 50px #0006}
+.game .t{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 56px;margin-top:32px}
+.game h2{font-size:clamp(32px,4.2vw,50px)}
+.meta{margin:12px 0 0;font-weight:500}
+.game ul{margin:0;padding-left:20px;display:grid;gap:10px}
+.lead{margin:0 0 16px;font-size:19px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.links .p{background:#fff;color:#16181D;border-color:#fff}
+.side{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 48px;align-items:center}
+.side .t{grid-template-columns:minmax(0,1fr);margin:0}
+#gamifying-code{background:#3C0A78}
+#eldovra{background:#16281A}
+#buggy{background:#A63C10}
+@media(max-width:860px){.game .t,.side{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="game" id="gamifying-code"><div class="in side">
+<video src="media/gamifying-code.mp4" poster="media/gamifying-code.jpg" width="960" height="600" style="height:auto" muted loop playsinline controls preload="none" aria-label="Gamifying Code gameplay: answering a question, then choosing an attack"></video>
+<div class="t"><div>
+<h2>Gamifying Code</h2>
+<p class="meta">Unity, C#, WebGL. Five-person senior design team, 2023 to 2024</p></div>
+<div><p class="lead">A browser game for University of Cincinnati recruiters. High school students answer IT questions to win battles.</p>
+<ul>
+<li>I was the backend game developer.</li>
+<li>I built the state machine that moves play between questions, attacks and end states.</li>
+<li>I wrote the health system, random enemy spawning and start screen, and added enemy attack animations.</li>
+</ul>
+<div class="links"><a class="btn p" href="https://github.com/bracko-3/Gamifying-Code">View the code</a><a class="btn" href="https://github.com/bracko-3/Gamifying-Code/blob/main/Gamifying_Code/Assets/Scripts/HealthManager.cs">My health system</a></div></div>
+</div></div></section>
+
+<section class="game" id="buggy"><div class="in">
+<video src="media/buggy.mp4" poster="media/buggy.jpg" width="1280" height="432" style="height:auto" muted loop playsinline controls preload="none" aria-label="Ultimate Buggy Pusher gameplay across canyon, city, tundra and space courses"></video>
+<div class="t"><div>
+<h2>Ultimate Buggy Pusher</h2>
+<p class="meta">Unity, C#. In development, built with AI coding tools</p></div>
+<div><p class="lead">A 3D mobile racing game. Tap a rhythm to push your buggy uphill, then steer it down on momentum alone.</p>
+<ul>
+<li>Versus mode races you against three AI teams with different skill, pacing and mistakes.</li>
+<li>Each rival follows a speed profile generated from the course, so it brakes before tight bends.</li>
+<li>An in-editor tool plays and records races by itself. It captured this footage.</li>
+</ul>
+<div class="links"><a class="btn p" href="mailto:grantchapel22@gmail.com?subject=Ultimate%20Buggy%20Pusher">Ask about Buggy</a></div></div>
+</div></div></section>
+
+<section class="game" id="eldovra"><div class="in">
+<video src="media/eldovra.mp4" poster="media/eldovra.jpg" width="1280" height="620" style="height:auto" muted loop playsinline controls preload="none" aria-label="Eldovra gameplay: an archer fights mushroom enemies, then a stone boss"></video>
+<div class="t"><div>
+<h2>Eldovra</h2>
+<p class="meta">Unity, C#. In development, built with AI coding tools</p></div>
+<div><p class="lead">A 2D action roguelike with a Warrior and an Archer, room-by-room dungeons and boss fights. Earlier builds were called ROKO.</p>
+<ul>
+<li>Defeated enemies drop experience orbs that land, then fly to the player and fill a level bar.</li>
+<li>Enemies patrol, turn at walls and ledges, and attack when the player is in range.</li>
+<li>The multiplayer prototype runs enemy AI, physics and health on the server, so every player sees the same fight.</li>
+</ul>
+<div class="links"><a class="btn p" href="mailto:grantchapel22@gmail.com?subject=Eldovra">Ask about Eldovra</a></div></div>
+</div></div></section>
+</main>
+<style>
+footer .in{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between;padding-block:clamp(40px,5vw,64px)}
+footer h2{font-size:clamp(28px,3.4vw,40px)}footer p{margin:10px 0 0;color:var(--soft)}
+footer .btn{background:var(--hot);border-color:var(--hot)}
+</style>
+<footer id="contact"><div class="in"><div><h2>Hiring a Unity developer?</h2><p>grantchapel22@gmail.com. Cincinnati, OH, open to remote.</p></div><a class="btn" href="mailto:grantchapel22@gmail.com">Email me</a></div></footer>
+<script>{
+// Play each preview only while it is on screen. People who prefer less motion press play themselves.
+const vids=document.querySelectorAll('video');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+  const watch=new IntersectionObserver(list=>{for(const e of list){if(e.isIntersecting)e.target.play().catch(()=>{});else e.target.pause()}},{threshold:.4});
+  vids.forEach(v=>watch.observe(v));
+}
+}</script>
+</body>
+</html>
